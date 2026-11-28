@@ -83,4 +83,9 @@ class ProductController extends Controller
             'type' => 'success'
         ]);
     }
+
+    public function show($id)
+    {
+        return view('products.show');
+    }
 }

@@ -8,6 +8,7 @@
     },
     "devDependencies": {
         "@tailwindcss/vite": "^4.0.0",
+        "@vitejs/plugin-react": "^6.3.0",
         "concurrently": "^10.0.3",
         "laravel-vite-plugin": "^3.1",
         "tailwindcss": "^4.0.0",
@@ -17,7 +18,14 @@
         "@laravel/multiplex": "^0.4.1"
     },
     "dependencies": {
+        "@hookform/resolvers": "^7.0.9",
+        "axios": "^1.21.1",
+        "react": "^19.3.1",
+        "react-dom": "^19.3.1",
+        "react-hook-form": "^7.92.0",
+        "sonner": "^2.0.8",
         "sweetalert2": "^11.26.25",
-        "toastify-js": "^1.12.0"
+        "toastify-js": "^1.12.0",
+        "zod": "^4.6.7"
     }
 }

@@ -20,4 +20,5 @@ Route::group(['prefix' => '/products', 'as' => 'products.'], function () {
     Route::put('/{id}', [ProductController::class, 'update'])->name('update');
     Route::delete('/{id}', [ProductController::class, 'delete'])->name('delete');
     Route::delete('/', [ProductController::class, 'deleteMany'])->name('delete-many');
+    Route::get('/{id}', [ProductController::class, 'show']);
 });

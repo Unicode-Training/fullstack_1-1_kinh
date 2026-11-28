@@ -27,14 +27,14 @@ class ProductStoreRequest extends FormRequest
             'price' => 'required|integer',
             'sale_price' => 'nullable|integer|lt:price',
             'description' => 'required',
-            'status' => ['nullable', Rule::in(['publish'])]
+            'status' => ['nullable', Rule::in(['publish', 'draft'])]
         ];
     }
 
     public function getValidatedData()
     {
         $data = parent::validated(); //Lấy dữ liệu đã được validate
-        $data['status'] = !empty($data['status']) ? 'PUBLISH' : 'DRAFT';
+        $data['status'] = !empty($data['status']) && $data['status'] === 'publish' ? 'PUBLISH' : 'DRAFT';
         return $data;
     }
 }

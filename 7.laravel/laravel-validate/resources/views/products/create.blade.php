@@ -43,5 +43,6 @@
         <button class="bg-green-600 px-3 py-1 rounded-lg text-white">Save</button>
         <a href="{{route('products.index')}}" class="bg-red-600 px-3 py-1 rounded-lg text-white">Cancel</a>
     </div>
+    @csrf
 </form>
 @endsection
