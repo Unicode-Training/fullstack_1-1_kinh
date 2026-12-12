@@ -14,7 +14,13 @@
             <label>Password</label>
             <input type="password" name="password" class="px-3 py-1 border border-gray-200 outline-0 w-full" placeholder="Password..."/>
         </div>
+        <div class="mb-3">
+            <label>
+                <input type="checkbox" name="remember" value="1"> Remember me
+            </label>
+        </div>
         <button class="bg-green-600 px-3 py-1 w-full text-white cursor-pointer">Login</button>
+        <p class="py-3 text-center"><a href="{{route('forgot-password')}}">Quên mật khẩu</a></p>
         @csrf
 </form>
 </div>
